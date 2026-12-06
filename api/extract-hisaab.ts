@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { extractHisaabWithGemini, GeminiApiError } from './_lib/geminiVision';
+import { extractHisaabWithGemini, GeminiApiError } from './_lib/geminiVision.js';
 
 interface ApiRequest extends IncomingMessage {
   body?: unknown;
